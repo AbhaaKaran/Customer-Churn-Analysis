@@ -60,18 +60,8 @@ Performed:
 
 ---
 
-### 3. Statistical Analysis
 
-Performed statistical tests including:
 
-- Descriptive Statistics
-- Skewness
-- Kurtosis
-- Shapiro-Wilk Normality Test
-- Independent T-Test
-- Pearson Correlation
-
----
 
 ### 4. Model Building
 
